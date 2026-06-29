@@ -27,4 +27,6 @@ pub const REFERENCE_SLICE: &[&str] = &["foo", "bar", "baz", "qux", "oof", "rab",
 
 pub mod by_fn;
 pub mod by_impl;
+
+#[macro_use]
 pub mod by_macro;
